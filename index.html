@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14211d">
+<meta name="description" content="Os Barrinhas — um cantinho para guardar e reviver as memórias da nossa família.">
+<title>Os Barrinhas | Memórias de família</title>
+<style>
+:root{--bg:#101815;--panel:#18231f;--panel2:#202e28;--cream:#f4ead7;--muted:#c2c7b9;--gold:#d6ae62;--green:#78977c;--line:#ffffff18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#101815eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:1.45rem;font-weight:700;letter-spacing:.02em}.brand span{color:var(--gold)}
+nav{display:flex;gap:24px;color:var(--muted);font-size:.93rem}nav a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--cream);padding:8px 12px;border-radius:12px}
+.hero{padding:54px 0 70px}.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:44px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:700}.hero h1{font:clamp(3rem,7vw,5.7rem)/.98 Georgia,serif;margin:14px 0 18px}.hero h1 em{color:var(--gold);font-style:normal}.slogan{font:italic 1.25rem Georgia,serif;color:#e9d6b2;margin:0 0 18px}.intro{color:var(--muted);max-width:470px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;font-weight:700;border:1px solid var(--gold);background:var(--gold);color:#1b211b}.btn.secondary{background:transparent;color:var(--cream);border-color:#ffffff40}.hero-image{position:relative}.hero-image:before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);border-radius:24px;opacity:.65}.hero-image img{position:relative;width:100%;display:block;aspect-ratio:4/5;object-fit:cover;object-position:center 35%;border-radius:24px;box-shadow:0 24px 70px #0008}
+section{padding:66px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}.kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:700}.section-head h2{font:clamp(2rem,4vw,3rem) Georgia,serif;margin:7px 0 0}.section-head p{max-width:420px;color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:#d6ae6270}.card img{width:100%;height:260px;object-fit:cover;display:block}.card-body{padding:18px}.tag{color:var(--gold);font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700}.card h3{font:1.45rem Georgia,serif;margin:7px 0}.card p{color:var(--muted);margin:0;font-size:.92rem}
+.video-placeholder{min-height:210px;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#3c5948,#1a2922 70%);color:var(--gold);font-size:2.5rem}.video-placeholder small{display:block;font-size:.8rem;color:var(--muted);text-align:center;margin-top:8px}
+.note{margin-top:18px;padding:16px 18px;border-left:3px solid var(--gold);background:#ffffff08;color:var(--muted);border-radius:0 12px 12px 0;font-size:.9rem}
+.memory-band{background:linear-gradient(120deg,#1d3027,#17221d);border:1px solid #ffffff18;border-radius:22px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:25px}.memory-band h2{font:2rem Georgia,serif;margin:0 0 8px}.memory-band p{margin:0;color:var(--muted);max-width:650px}
+footer{padding:34px 0 42px;color:var(--muted);text-align:center;font-size:.88rem}footer strong{font-family:Georgia,serif;color:var(--cream);font-size:1.15rem}
+.viewer{position:fixed;inset:0;background:#000e;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.viewer.open{display:flex}.viewer img{max-width:min(100%,900px);max-height:88vh;object-fit:contain;border-radius:12px}.close{position:absolute;top:18px;right:20px;border:1px solid #ffffff55;background:#17221d;color:white;border-radius:50%;width:44px;height:44px;font-size:1.4rem;cursor:pointer}
+@media(max-width:760px){.nav{height:64px}nav{display:none;position:absolute;top:64px;left:0;right:0;background:#101815;padding:18px 22px 22px;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero{padding:38px 0 52px}.hero-grid{grid-template-columns:1fr;gap:30px}.hero-image{max-width:520px}.hero-image img{aspect-ratio:4/4.5}.section-head{display:block}.section-head p{margin-top:12px}.cards{grid-template-columns:1fr}.card img{height:auto;max-height:420px}.memory-band{display:block}.memory-band .btn{margin-top:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#inicio">Os <span>Barrinhas</span></a>
+  <button class="menu" id="menuBtn" aria-label="Abrir menu">☰</button>
+  <nav id="navLinks"><a href="#inicio">Início</a><a href="#episodios">Vlogs</a><a href="#galeria">Galeria</a><a href="#memorias">Memórias</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio" style="border:0">
+ <div class="wrap hero-grid">
+  <div><div class="eyebrow">Nossa família • nossas histórias</div>
+   <h1>Os <em>Barrinhas</em></h1>
+   <p class="slogan">“Barrinha é Barrinha, aonde vai ARRASA!”</p>
+   <p class="intro">Um cantinho feito para guardar os encontros, as risadas, as festas e todos aqueles momentos que merecem ser lembrados. Porque história boa é história compartilhada.</p>
+   <div class="hero-actions"><a class="btn" href="#episodios">▶ Ver nossos vlogs</a><a class="btn secondary" href="#galeria">Explorar memórias</a></div>
+  </div>
+  <div class="hero-image"><img src="assets/familia-barrinhas.webp" alt="Ilustração da família Barrinhas reunida"></div>
+ </div>
+</section>
+<section id="episodios"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">Dê o play</div><h2>Nossos episódios</h2></div><p>Os encontros viram histórias, e as histórias ficam aqui para a gente assistir de novo — quantas vezes quiser.</p></div>
+ <div class="cards">
+  <article class="card"><div class="video-placeholder">▶<div><small>EM BREVE</small></div></div><div class="card-body"><span class="tag">Vlog da família</span><h3>Nossos momentos</h3><p>O primeiro episódio vai aparecer aqui assim que adicionarmos o link do YouTube.</p></div></article>
+  <article class="card"><div class="video-placeholder">▶<div><small>EM BREVE</small></div></div><div class="card-body"><span class="tag">Festas e encontros</span><h3>É dia de comemorar!</h3><p>Um espaço para aniversários, Natal, amigo secreto e todas as nossas comemorações.</p></div></article>
+  <article class="card"><div class="video-placeholder">▶<div><small>EM BREVE</small></div></div><div class="card-body"><span class="tag">Novas lembranças</span><h3>Mais um capítulo</h3><p>Novos vídeos serão acrescentados conforme a família for vivendo novas histórias.</p></div></article>
+ </div>
+ <div class="note">Os vídeos serão incorporados aqui a partir dos links do canal do YouTube. Os arquivos originais continuam guardados separadamente como cópia de segurança.</div>
+</div></section>
+<section id="galeria"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">Álbum de família</div><h2>Galeria de lembranças</h2></div><p>Cada foto guarda um pedacinho da nossa história. Aos poucos, os álbuns por ano e ocasião vão ganhar vida por aqui.</p></div>
+ <div class="cards">
+  <article class="card"><img class="zoomable" src="assets/natal-barrinhas.webp" alt="Ilustração da família reunida no Natal" loading="lazy"><div class="card-body"><span class="tag">Dezembro • Família</span><h3>Natal em família</h3><p>Uma lembrança ilustrada de uma das épocas mais especiais do ano.</p></div></article>
+  <article class="card"><img class="zoomable" src="assets/familia-barrinhas.webp" alt="Retrato ilustrado da família" loading="lazy"><div class="card-body"><span class="tag">Nossa história</span><h3>Quem faz parte</h3><p>O nosso retrato de família — cada pessoa faz parte dessa história.</p></div></article>
+  <article class="card"><div class="video-placeholder" style="height:260px">✦</div><div class="card-body"><span class="tag">Novos álbuns</span><h3>Mais fotos em breve</h3><p>Os próximos álbuns poderão ser organizados por ano, festa ou encontro.</p></div></article>
+ </div>
+ <div class="note">Esta é a primeira versão visual. A área de envio de fotos, download de álbuns e compartilhamento será ativada depois de conectarmos um armazenamento com acesso protegido para você e seu tio.</div>
+</div></section>
+<section id="memorias"><div class="wrap"><div class="memory-band">
+ <div><div class="kicker">De geração em geração</div><h2>Memórias que ficam.</h2><p>Mais do que fotos e vídeos: um lugar para revisitar as pessoas, os lugares e os momentos que fazem dos Barrinhas uma família única.</p></div>
+ <a class="btn secondary" href="#inicio">Voltar ao começo ↑</a>
+</div></div></section>
+</main>
+<footer><div class="wrap"><strong>Os Barrinhas</strong><br>“Barrinha é Barrinha, aonde vai ARRASA!”<br><span>Feito com carinho para guardar nossas histórias. ♥</span></div></footer>
+<div class="viewer" id="viewer" role="dialog" aria-label="Visualização da foto"><button class="close" id="closeViewer" aria-label="Fechar">×</button><img id="viewerImg" alt=""></div>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const viewer=document.getElementById('viewer'),viewerImg=document.getElementById('viewerImg');
+document.querySelectorAll('.zoomable').forEach(img=>img.addEventListener('click',()=>{viewerImg.src=img.src;viewerImg.alt=img.alt;viewer.classList.add('open')}));
+function closeViewer(){viewer.classList.remove('open');viewerImg.src=''}
+document.getElementById('closeViewer').addEventListener('click',closeViewer);
+viewer.addEventListener('click',e=>{if(e.target===viewer)closeViewer()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeViewer()});
+</script>
+</body></html>

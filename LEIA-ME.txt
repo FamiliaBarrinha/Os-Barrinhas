@@ -1,0 +1,19 @@
+# Os Barrinhas
+
+Primeira versão visual do site da família.
+
+## Como visualizar
+Abra o arquivo `index.html` em um navegador. Mantenha a pasta `assets` junto dele.
+
+## Publicar no GitHub Pages
+Envie `index.html` e a pasta `assets` para a raiz do repositório `OS-Barrinhas`. O GitHub Pages já foi configurado para publicar a raiz da branch principal.
+
+## O que esta versão já tem
+- Layout responsivo para celular e tablet
+- Identidade visual Os Barrinhas e frase oficial
+- Ilustrações enviadas pela família
+- Seções de Vlogs, Galeria e Memórias
+- Visualização ampliada das imagens
+
+## Próximas etapas
+Esta é uma primeira versão de apresentação. Os links dos vídeos do YouTube, álbuns de fotos reais, upload protegido para duas pessoas, download de fotos/álbuns e compartilhamento serão conectados em uma próxima etapa com armazenamento e autenticação. Não coloque chaves secretas em arquivos públicos do site.
